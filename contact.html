@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Malathy R R about technology, learning projects, and collaboration opportunities.">
+  <meta name="robots" content="index, follow">
+  <title>Contact | Malathy R R</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Malathy R R home">Malathy<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav id="primary-navigation" class="primary-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main-content" class="container page-main">
+    <header class="page-heading">
+      <p class="eyebrow">SAY HELLO</p>
+      <h1>Get in touch</h1>
+      <p>Have a project idea, learning resource, or opportunity to share? Send a message using the accessible form below.</p>
+    </header>
+    <section class="form-panel" aria-labelledby="form-title">
+      <h2 id="form-title">Send a message</h2>
+      <form id="contact-form" action="mailto:YOUR_EMAIL@example.com" method="post" enctype="text/plain">
+        <p class="form-hint">Before publishing, replace YOUR_EMAIL@example.com in this page with your preferred email address.</p>
+        <div class="form-field">
+          <label for="name">Your name <span aria-hidden="true">*</span></label>
+          <input id="name" name="Name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address <span aria-hidden="true">*</span></label>
+          <input id="email" name="Email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="Subject" type="text">
+        </div>
+        <div class="form-field">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="Message" rows="6" required></textarea>
+        </div>
+        <button class="button primary-button" type="submit">Send message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><p>© <span data-current-year>2026</span> Malathy R R. Built with semantic HTML5.</p><a href="#main-content">Back to top ↑</a></div></footer>
+</body>
+</html>
