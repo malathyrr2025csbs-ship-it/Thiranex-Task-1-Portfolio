@@ -43,3 +43,64 @@ Take screenshots of:
 5. Lighthouse Accessibility and SEO results
 
 Submit the extracted project folder or ZIP using the upload/submission method shown in your Thiranex task portal.
+## Task 2: Advanced CSS3 & Responsive Architecture
+
+### Project Description
+This task focuses on transforming a semantic portfolio website into a visually attractive, responsive website using modern CSS3 techniques.
+
+### Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+### Features Implemented
+- Responsive layouts for mobile, tablet, and desktop screens.
+- CSS Grid for structured content layouts.
+- Flexbox for navigation and flexible alignment.
+- CSS variables for consistent styling.
+- Light and dark theme toggle.
+- Mobile-friendly navigation menu.
+- Responsive typography and spacing.
+- Interactive elements and hover effects.
+
+### Lighthouse Performance Report
+
+| Category | Score |
+|---|---:|
+| Performance | 100 |
+| Accessibility | 95 |
+| Best Practices | 96 |
+| SEO | 100 |
+
+### Screenshots
+
+**Desktop View**
+
+![Desktop View](screenshots/desktop-view.png)
+
+**Mobile View**
+
+![Mobile View](screenshots/mobile-view.png)
+
+**Tablet View**
+
+![Tablet View](screenshots/tablet-view.png)
+
+**Light Theme**
+
+![Light Theme](screenshots/lightmode.png)
+
+**Dark Theme**
+
+![Dark Theme](screenshots/darkmode.png)
+
+**Lighthouse Report**
+
+![Lighthouse Report](screenshots/lighthouse-report.png)
+
+### Live Website
+https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/
+
+### GitHub Repository
+https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio
