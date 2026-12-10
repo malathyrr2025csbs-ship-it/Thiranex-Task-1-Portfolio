@@ -1,4 +1,4 @@
-# Thiranex Task 1 – HTML5 Semantic Structure & Accessibility
+## Thiranex Internship – Portfolio (Tasks 1 & 2)
 
 ## Project contents
 - `index.html` – Home page
