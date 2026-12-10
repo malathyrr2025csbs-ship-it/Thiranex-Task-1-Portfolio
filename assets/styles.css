@@ -564,3 +564,43 @@ button {
   }
 
 }
+/* 19. CONTACT FORM DESIGN IMPROVEMENTS */
+
+.form-panel {
+  max-width: 750px;
+  margin: 30px auto;
+  padding: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.form-panel h2 {
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.contact-form button {
+  width: fit-content;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .form-panel {
+    padding: 20px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
