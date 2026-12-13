@@ -303,3 +303,39 @@ sortFilter.addEventListener("change", filterProducts);
 renderCart();
 renderWishlist();
 loadProducts();
+// CLIENT-SIDE ROUTING
+
+function handleRoute() {
+    const route = window.location.hash.slice(2) || "home";
+
+    const validRoutes = ["home", "products", "cart", "wishlist"];
+
+    const currentRoute = validRoutes.includes(route)
+        ? route
+        : "home";
+
+    // Show only the selected section
+    document.querySelectorAll("main > section").forEach(section => {
+        section.hidden = section.id !== currentRoute;
+    });
+
+    // Highlight the active navigation link
+    document.querySelectorAll("nav a").forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === `#/${currentRoute}`
+        );
+    });
+
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// Listen for navigation changes
+window.addEventListener("hashchange", handleRoute);
+
+// Open the home page by default
+if (!window.location.hash) {
+    window.location.hash = "#/home";
+} else {
+    handleRoute();
+}
