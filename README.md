@@ -347,27 +347,40 @@ Product information is dynamically fetched using the Fake Store API.
 
 [Visit ShopNest](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-5-shopnest/)
 
-## 📂 Project Structure
+## 📸 Project Screenshots
 
-```text
-task-5-shopnest/
-│
-├── index.html
-├── style.css
-├── script.js
-├── s.homepage.png
-├── s.products.png
-├── s.search.png
-├── s.category filter.png
-├── s.sorting.png
-├── s.shopping cart.png
-├── s.wishlist.png
-├── s.desktop view.png
-├── s.mobile view.png
-├── s.tablet view.png
-├── s.report.png
-└── README.md
-```
+### 1. Homepage
+![Homepage](s.homepage.png)
+
+### 2. Products
+![Products](s.products.png)
+
+### 3. Search
+![Search](s.search.png)
+
+### 4. Category Filter
+![Category Filter](s.category%20filter.png)
+
+### 5. Sorting
+![Sorting](s.sorting.png)
+
+### 6. Shopping Cart
+![Shopping Cart](s.shopping%20cart.png)
+
+### 7. Wishlist
+![Wishlist](s.wishlist.png)
+
+### 8. Desktop View
+![Desktop View](s.desktop%20view.png)
+
+### 9. Mobile View
+![Mobile View](s.mobile%20view.png)
+
+### 10. Tablet View
+![Tablet View](s.tablet%20view.png)
+
+### 11. Lighthouse Report
+![Lighthouse Report](s.report.png)
 
 ## 🎓 Internship Task
 
