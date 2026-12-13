@@ -221,6 +221,7 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 [Open Weather Dashboard](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-4-weather/)
 
 ## GitHub Repository
+------
 ---
 
 # Task 5: Full-Stack Deployment & Project Architecture
@@ -252,57 +253,57 @@ Product information is dynamically retrieved using the Fake Store API.
 - Manage product quantities.
 - Calculate the total cart price.
 - Add and remove products from the wishlist.
-- Save cart and wishlist data using `window.localStorage`.
+- Automatically save cart and wishlist data using `window.localStorage`.
 - Retain saved data after refreshing the browser.
 - Implement client-side routing.
-- Responsive design for desktop, tablet, and mobile devices.
+- Responsive user interface for desktop, tablet, and mobile devices.
 - Accessible form controls and keyboard focus indicators.
 
 ## Screenshots
 
 ### 1. Homepage
 
-![ShopNest Homepage](./s.homepage.png)
+![ShopNest Homepage](./task-5-shopnest/s.homepage.png)
 
 ### 2. Products Page
 
-![Products](./s.products.png)
+![Products](./task-5-shopnest/s.products.png)
 
 ### 3. Search Functionality
 
-![Search](./s.search.png)
+![Search](./task-5-shopnest/s.search.png)
 
 ### 4. Category Filtering
 
-![Category Filter](./s.category%20filter.png)
+![Category Filter](./task-5-shopnest/s.category%20filter.png)
 
 ### 5. Price Sorting
 
-![Sorting](./s.sorting.png)
+![Sorting](./task-5-shopnest/s.sorting.png)
 
 ### 6. Shopping Cart
 
-![Shopping Cart](./s.shopping%20cart.png)
+![Shopping Cart](./task-5-shopnest/s.shopping%20cart.png)
 
 ### 7. Wishlist
 
-![Wishlist](./s.wishlist.png)
+![Wishlist](./task-5-shopnest/s.wishlist.png)
 
 ### 8. Desktop View
 
-![Desktop View](./s.desktop%20view.png)
+![Desktop View](./task-5-shopnest/s.desktop%20view.png)
 
 ### 9. Tablet View
 
-![Tablet View](./s.tablet%20view.png)
+![Tablet View](./task-5-shopnest/s.tablet%20view.png)
 
 ### 10. Mobile View
 
-![Mobile View](./s.mobile%20view.png)
+![Mobile View](./task-5-shopnest/s.mobile%20view.png)
 
 ### 11. Lighthouse Report
 
-![Lighthouse Report](./s.report.png)
+![Lighthouse Report](./task-5-shopnest/s.report.png)
 
 ## Lighthouse Performance Report
 
@@ -319,6 +320,4 @@ Product information is dynamically retrieved using the Fake Store API.
 
 ## GitHub Repository
 
-[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio/tree/main/task-5-shopnest)
-[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
-
+[View Task 5 GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio/tree/main/task-5-shopnest)
