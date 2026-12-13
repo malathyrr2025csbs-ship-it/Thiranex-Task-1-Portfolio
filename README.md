@@ -221,89 +221,90 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 [Open Weather Dashboard](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-4-weather/)
 
 ## GitHub Repository
+---
 
-[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
-# TASK:5:🛍️ ShopNest – Online Shopping Website
+# Task 5: Full-Stack Deployment & Project Architecture
 
-## 📌 Project Overview
+## Project Description
 
-ShopNest is a responsive online shopping website developed as part of **Thiranex Internship – Task 5: Full-Stack Deployment & Project Architecture**.
-
-The website allows users to explore products, search for items, filter products by category, sort products by price, add products to a shopping cart, and maintain a wishlist.
+Developed ShopNest, a responsive online shopping website using HTML, CSS, and JavaScript. The application allows users to explore products, search for items, filter products by category, sort products by price, manage a shopping cart, and maintain a wishlist.
 
 Product information is dynamically retrieved using the Fake Store API.
 
-## 🎯 Objectives
-
-- Build a responsive e-commerce website.
-- Implement modular frontend architecture.
-- Integrate an external API using Fetch API.
-- Implement client-side routing.
-- Provide shopping cart and wishlist functionality.
-- Store shopping cart and wishlist data using Local Storage.
-- Optimize the website for performance and accessibility.
-- Deploy the project online.
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
 - Fetch API
 - Fake Store API
-- Local Storage
-- GitHub
+- Browser Local Storage
 - GitHub Pages
 
-## ✨ Features
+## Features Implemented
 
-1. **Responsive Design:** Supports desktop, tablet, and mobile devices.
-2. **Product Listing:** Dynamically displays products from the Fake Store API.
-3. **Search Functionality:** Search products by their names.
-4. **Category Filtering:** Filter products based on categories.
-5. **Price Sorting:** Sort products from low to high and high to low.
-6. **Shopping Cart:** Add and remove products and manage quantities.
-7. **Wishlist:** Save and remove favourite products.
-8. **Local Storage:** Maintains cart and wishlist data after refreshing the page.
-9. **Client-Side Routing:** Navigate between Home, Products, Cart, and Wishlist.
-10. **Accessibility:** Includes labelled form controls and keyboard focus indicators.
+- Display products dynamically using the Fake Store API.
+- Search products by name.
+- Filter products by category.
+- Sort products by price (Low to High and High to Low).
+- Add products to the shopping cart.
+- Remove products from the shopping cart.
+- Manage product quantities.
+- Calculate the total cart price.
+- Add and remove products from the wishlist.
+- Save cart and wishlist data using `window.localStorage`.
+- Retain saved data after refreshing the browser.
+- Implement client-side routing.
+- Responsive design for desktop, tablet, and mobile devices.
+- Accessible form controls and keyboard focus indicators.
 
-## 📸 Screenshots
+## Screenshots
 
 ### 1. Homepage
-![ShopNest Homepage](s.homepage.png)
+
+![ShopNest Homepage](./s.homepage.png)
 
 ### 2. Products Page
-![Products](s.products.png)
+
+![Products](./s.products.png)
 
 ### 3. Search Functionality
-![Search](s.search.png)
+
+![Search](./s.search.png)
 
 ### 4. Category Filtering
-![Category Filter](s.category%20filter.png)
+
+![Category Filter](./s.category%20filter.png)
 
 ### 5. Price Sorting
-![Sorting](s.sorting.png)
+
+![Sorting](./s.sorting.png)
 
 ### 6. Shopping Cart
-![Shopping Cart](s.shopping%20cart.png)
+
+![Shopping Cart](./s.shopping%20cart.png)
 
 ### 7. Wishlist
-![Wishlist](s.wishlist.png)
+
+![Wishlist](./s.wishlist.png)
 
 ### 8. Desktop View
-![Desktop View](s.desktop%20view.png)
+
+![Desktop View](./s.desktop%20view.png)
 
 ### 9. Tablet View
-![Tablet View](s.tablet%20view.png)
+
+![Tablet View](./s.tablet%20view.png)
 
 ### 10. Mobile View
-![Mobile View](s.mobile%20view.png)
+
+![Mobile View](./s.mobile%20view.png)
 
 ### 11. Lighthouse Report
-![Lighthouse Report](s.report.png)
 
-## 📊 Lighthouse Performance Report
+![Lighthouse Report](./s.report.png)
+
+## Lighthouse Performance Report
 
 | Category | Score |
 |---|---:|
@@ -312,59 +313,12 @@ Product information is dynamically retrieved using the Fake Store API.
 | Best Practices | 100 |
 | SEO | 100 |
 
-## 🌐 API Integration
+## Live Website
 
-**Fake Store API**
+[Open Task 5 – ShopNest Online Shopping Website](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-5-shopnest/)
 
-Used to retrieve product information dynamically, including:
+## GitHub Repository
 
-- Product titles
-- Product images
-- Product prices
-- Product categories
-- Product descriptions
+[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio/tree/main/task-5-shopnest)
+[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
 
-## 💾 Data Storage
-
-Browser Local Storage is used to save:
-
-- Shopping cart items
-- Wishlist items
-
-This allows the saved information to remain available after refreshing the website.
-
-## 🚀 Live Demo
-
-[View ShopNest – Online Shopping Website](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-5-shopnest/)
-
-## 📂 Project Structure
-
-```text
-task-5-shopnest/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-│
-├── s.homepage.png
-├── s.products.png
-├── s.search.png
-├── s.category filter.png
-├── s.sorting.png
-├── s.shopping cart.png
-├── s.wishlist.png
-├── s.desktop view.png
-├── s.tablet view.png
-├── s.mobile view.png
-└── s.report.png
-```
-
-## ✅ Conclusion
-
-ShopNest demonstrates the development of a responsive e-commerce website with dynamic API integration, client-side routing, shopping cart management, wishlist functionality, and persistent browser storage.
-
-The project helped develop practical skills in frontend development, API integration, responsive architecture, accessibility, and web deployment.
-
-**Internship:** Thiranex  
-**Task:** Task 5 – Full-Stack Deployment & Project Architecture
