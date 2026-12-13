@@ -1,1 +1,79 @@
-Weather Dashboard - Task 4
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check real-time weather conditions for any city.">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="weather-container">
+
+        <header>
+            <h1>☁️ Weather Dashboard</h1>
+            <p>Discover the weather in your city</p>
+        </header>
+
+        <section class="search-section">
+            <form id="weather-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter city name..."
+                    aria-label="Enter city name"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <p id="message" role="status">Search for a city to see its weather.</p>
+
+        <section id="weather-result" class="weather-result" hidden>
+
+            <h2 id="city-name"></h2>
+
+            <div class="temperature-section">
+                <span id="weather-icon">🌤️</span>
+                <h2 id="temperature">--°C</h2>
+                <p id="weather-description"></p>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="weather-card">
+                    <span>💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>💨</span>
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">-- km/h</p>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌡️</span>
+                    <h3>Feels Like</h3>
+                    <p id="feels-like">--°C</p>
+                </div>
+
+            </div>
+
+            <p id="updated-time"></p>
+
+        </section>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
