@@ -104,3 +104,59 @@ https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/
 
 ### GitHub Repository
 https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio
+---
+
+# Task 3: JavaScript Logic & State Management
+
+## Project Description
+
+Developed an interactive To-Do List application using HTML, CSS, and JavaScript. The application allows users to manage daily tasks with automatic data storage using browser Local Storage.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Browser Local Storage
+- GitHub Pages
+
+## Features Implemented
+
+- Create new tasks.
+- Display all tasks dynamically.
+- Edit existing tasks.
+- Delete tasks.
+- Mark tasks as completed.
+- Filter tasks by All, Active, and Completed.
+- Automatically save tasks using `window.localStorage`.
+- Retain saved tasks after refreshing the browser.
+- Dynamically update task counters.
+- Responsive user interface.
+
+## Screenshots
+
+### 1. Application View
+![To-Do List Application](task-3-todo/view-page.png)
+
+### 2. Tasks Added
+![Tasks Added](task-3-todo/Tasks%20added.png)
+
+### 3. Edit Functionality
+![Edit Task](task-3-todo/edit%20page.png)
+
+### 4. Completed Filter
+![Completed Filter](task-3-todo/completed%20filter.png)
+
+### 5. Active Filter
+![Active Filter](task-3-todo/active%20filter.png)
+
+### 6. Local Storage Persistence
+![Data Persistence](task-3-todo/Data%20Persistence.png)
+
+## Live Website
+
+[Open Task 3 – To-Do List Application](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-3-todo/)
+
+## GitHub Repository
+
+[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
