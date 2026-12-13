@@ -223,3 +223,155 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 ## GitHub Repository
 
 [View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
+# ShopNest – Online Shopping Website
+
+## Project Overview
+
+ShopNest is a responsive online shopping website developed as part of Task 5 – Full-Stack Deployment & Project Architecture during my Thiranex internship.
+
+The website allows users to explore products, search and filter items, sort products by price, add products to a shopping cart, and save their favourite products to a wishlist.
+
+Product information is dynamically retrieved using the Fake Store API.
+
+## Live Demo
+
+[View ShopNest Website](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-5-shopnest/)
+
+## Technologies Used
+
+- HTML5 – Website structure
+- CSS3 – Styling and responsive design
+- JavaScript – Functionality and interactivity
+- Fake Store API – Dynamic product data
+- Local Storage – Saving cart and wishlist data
+- GitHub – Version control and hosting
+
+## Features
+
+### 1. Product Display
+- Displays products dynamically using an external API.
+- Shows product images, names, prices, and details.
+
+### 2. Search Functionality
+- Allows users to search for products by name.
+
+### 3. Category Filtering
+- Filters products based on their categories.
+
+### 4. Price Sorting
+- Sorts products from low to high price.
+- Sorts products from high to low price.
+
+### 5. Shopping Cart
+- Add products to the cart.
+- Remove products from the cart.
+- Manage product quantities.
+- Automatically calculates the total price.
+
+### 6. Wishlist
+- Add favourite products to the wishlist.
+- Remove products from the wishlist.
+
+### 7. Local Storage
+- Saves cart and wishlist information.
+- Maintains saved items after refreshing the page.
+
+### 8. Client-Side Routing
+- Separate navigation for Home, Products, Cart, and Wishlist.
+- Uses hash-based navigation.
+
+### 9. Responsive Design
+- Supports desktop, tablet, and mobile screens.
+- Uses CSS Grid, Flexbox, and responsive media queries.
+
+## Project Structure
+
+```text
+task-5-shopnest/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── s.homepage.png
+├── s.products.png
+├── s.search.png
+├── s.category filter.png
+├── s.sorting.png
+├── s.shopping cart.png
+├── s.wishlist.png
+├── s.mobile view.png
+├── s.tablet view.png
+├── s.desktop view.png
+├── s.report.png
+│
+└── README.md
+```
+
+## Screenshots
+
+### Homepage
+![Homepage](s.homepage.png)
+
+### Products
+![Products](s.products.png)
+
+### Search
+![Search](s.search.png)
+
+### Category Filter
+![Category Filter](s.category%20filter.png)
+
+### Price Sorting
+![Sorting](s.sorting.png)
+
+### Shopping Cart
+![Shopping Cart](s.shopping%20cart.png)
+
+### Wishlist
+![Wishlist](s.wishlist.png)
+
+### Responsive Views
+
+**Desktop View**
+
+![Desktop](s.desktop%20view.png)
+
+**Tablet View**
+
+![Tablet](s.tablet%20view.png)
+
+**Mobile View**
+
+![Mobile](s.mobile%20view.png)
+
+### Lighthouse Report
+
+![Lighthouse Report](s.report.png)
+
+## Lighthouse Performance Results
+
+| Category | Score |
+|---|---:|
+| Performance | 100 |
+| Accessibility | 96 |
+| Best Practices | 100 |
+| SEO | 100 |
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Developing responsive web applications.
+- Working with external APIs using JavaScript Fetch.
+- Implementing asynchronous JavaScript.
+- Managing application data using Local Storage.
+- Creating client-side navigation.
+- Organizing project files and maintaining a GitHub repository.
+- Testing website performance and accessibility using Lighthouse.
+
+## Conclusion
+
+ShopNest demonstrates the development of a responsive and interactive online shopping website using HTML, CSS, and JavaScript. The project helped me understand API integration, client-side routing, data persistence, responsive architecture, and website performance optimization.
+
+**Developed as part of Thiranex Internship – Task 5.**
