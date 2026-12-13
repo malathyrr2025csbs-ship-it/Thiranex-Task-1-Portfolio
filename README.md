@@ -160,3 +160,58 @@ Developed an interactive To-Do List application using HTML, CSS, and JavaScript.
 ## GitHub Repository
 
 [View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
+---
+
+# Task 4: Asynchronous JavaScript & RESTful APIs
+
+## Project Description
+
+Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The application fetches live weather information from the Open-Meteo REST API based on the city entered by the user.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+- Async/Await
+- RESTful API
+- JSON
+- Open-Meteo API
+- GitHub Pages
+
+## Features Implemented
+
+- Search weather information by city name.
+- Fetch live weather data using the Fetch API.
+- Use async/await for asynchronous operations.
+- Retrieve city coordinates using the Geocoding API.
+- Process nested JSON weather data.
+- Display temperature and weather conditions.
+- Display humidity and wind speed.
+- Display feels-like temperature.
+- Dynamically update weather information.
+- Handle invalid city names and network errors.
+- Responsive user interface.
+
+## Screenshots
+
+### 1. Chennai Weather
+![Chennai Weather](task-4-weather/Chennai-weather.png)
+
+### 2. Tokyo Weather
+![Tokyo Weather](task-4-weather/Tokyo-weather.png)
+
+### 3. Humidity and Wind Speed
+![Humidity and Wind Speed](task-4-weather/Humidity-wind-speed.png)
+
+### 4. Invalid City Error
+![Invalid City Error](task-4-weather/Invalid-city.png)
+
+## Live Website
+
+[Open Weather Dashboard](https://malathyrr2025csbs-ship-it.github.io/Thiranex-Task-1-Portfolio/task-4-weather/)
+
+## GitHub Repository
+
+[View GitHub Repository](https://github.com/malathyrr202
