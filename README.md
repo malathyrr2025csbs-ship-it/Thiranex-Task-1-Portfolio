@@ -162,6 +162,8 @@ Developed an interactive To-Do List application using HTML, CSS, and JavaScript.
 [View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
 ---
 
+---
+
 # Task 4: Asynchronous JavaScript & RESTful APIs
 
 ## Project Description
@@ -175,7 +177,7 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 - JavaScript
 - Fetch API
 - Async/Await
-- RESTful API
+- RESTful APIs
 - JSON
 - Open-Meteo API
 - GitHub Pages
@@ -187,26 +189,32 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 - Use async/await for asynchronous operations.
 - Retrieve city coordinates using the Geocoding API.
 - Process nested JSON weather data.
-- Display temperature and weather conditions.
+- Display current temperature.
 - Display humidity and wind speed.
 - Display feels-like temperature.
+- Display weather conditions and icons.
 - Dynamically update weather information.
-- Handle invalid city names and network errors.
+- Handle invalid city names.
+- Handle network errors.
 - Responsive user interface.
 
 ## Screenshots
 
 ### 1. Chennai Weather
-![Chennai Weather](task-4-weather/Chennai-weather.png)
+
+![Chennai Weather](task-4-weather/chennai%20whether.png)
 
 ### 2. Tokyo Weather
-![Tokyo Weather](task-4-weather/Tokyo-weather.png)
 
-### 3. Humidity and Wind Speed
-![Humidity and Wind Speed](task-4-weather/Humidity-wind-speed.png)
+![Tokyo Weather](task-4-weather/tokyo%20whether.png)
+
+### 3. Weather Dashboard – Temperature, Humidity and Wind Speed
+
+![Weather Dashboard](task-4-weather/view%20page.png)
 
 ### 4. Invalid City Error
-![Invalid City Error](task-4-weather/Invalid-city.png)
+
+![Invalid City Error](task-4-weather/invalid%20city.png)
 
 ## Live Website
 
@@ -214,4 +222,4 @@ Developed a real-time Weather Dashboard using HTML, CSS, and JavaScript. The app
 
 ## GitHub Repository
 
-[View GitHub Repository](https://github.com/malathyrr202
+[View GitHub Repository](https://github.com/malathyrr2025csbs-ship-it/Thiranex-Task-1-Portfolio)
