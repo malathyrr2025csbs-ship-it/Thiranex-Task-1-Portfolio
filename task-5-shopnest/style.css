@@ -282,3 +282,80 @@ nav a.active {
     border-bottom: 2px solid #4f46e5;
     padding-bottom: 5px;
 }
+/* ==================================
+   ACCESSIBILITY IMPROVEMENTS
+================================== */
+
+/* Search, category and sorting labels */
+.controls label {
+    display: block;
+    font-weight: 600;
+    color: #222222;
+    align-self: center;
+}
+
+/* Input and dropdown contrast */
+.controls input,
+.controls select {
+    color: #222222;
+    background-color: #ffffff;
+    border: 1px solid #555555;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Placeholder text */
+.controls input::placeholder {
+    color: #555555;
+    opacity: 1;
+}
+
+/* Product section text */
+.products-section > p {
+    color: #444444;
+}
+
+/* Status messages */
+#status-message {
+    color: #333333;
+}
+
+/* Navigation links */
+nav a {
+    color: #222222;
+}
+
+/* Active navigation link */
+nav a.active {
+    color: #4f46e5;
+    border-bottom: 2px solid #4f46e5;
+    padding-bottom: 5px;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #f97316;
+    outline-offset: 3px;
+}
+
+/* Button text contrast */
+button {
+    cursor: pointer;
+}
+
+/* Mobile-friendly controls */
+@media (max-width: 600px) {
+    .controls {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .controls input,
+    .controls select {
+        width: 100%;
+    }
+}
